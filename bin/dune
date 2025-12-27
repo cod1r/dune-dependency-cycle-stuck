@@ -1,0 +1,4 @@
+(executable
+ (public_name dune-dependency-cycle-stuck)
+ (name main)
+ (libraries dune_dependency_cycle_stuck))
